@@ -1,0 +1,6 @@
+{
+  "appId": "hu.dunakeszi.drive",
+  "appName": "Dunakeszi Drive",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}

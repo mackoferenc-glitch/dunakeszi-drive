@@ -1,0 +1,16 @@
+{
+  "name": "dunakeszi-drive",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Dunakeszi Drive mobile driving game prototype",
+  "scripts": {
+    "build": "mkdir -p www && cp index.html style.css game.js manifest.webmanifest sw.js www/"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/core": "^6.2.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.2.0"
+  }
+}
