@@ -2,23 +2,19 @@
 <html lang="hu">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-<meta name="theme-color" content="#17232b"><meta name="description" content="Dunakeszi Drive - mobilos városi autózós prototípus">
+<meta name="theme-color" content="#17232b"><meta name="description" content="Dunakeszi Drive - mobilos városi autózós játék">
 <link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css">
 <title>Dunakeszi Drive</title>
 </head>
 <body>
 <div id="loading"><div class="logo">DUNAKESZI <b>DRIVE</b></div><div id="loadmsg">Városadatok előkészítése…</div><div class="bar"><i id="progress"></i></div></div>
-<div id="game"></div>
-<div id="attribution">© OpenStreetMap contributors</div>
+<div id="game"></div><div id="attribution">© OpenStreetMap contributors</div>
 <div id="hud">
- <div class="top"><div class="pill" id="mission">SZABAD AUTÓZÁS</div><div class="pill" id="wanted">KÖRÖZÉS ☆☆☆☆☆</div><button id="pause">Ⅱ</button></div>
+ <div class="top"><div class="pill">SZABAD AUTÓZÁS</div><div class="pill">DUNAKESZI</div><button id="pause">Ⅱ</button></div>
  <div class="bottom"><div class="mapbox"><canvas id="minimap" width="180" height="180"></canvas></div>
- <div class="stats"><div class="speed"><span id="speed">0</span><small> km/h</small></div><div class="damage">Sérülés <b id="damage">0%</b></div><div id="hint">WASD / nyilak · mobilon a gombok</div></div></div>
- <div class="controls">
-  <div class="steer"><button data-key="ArrowLeft">◀</button><button data-key="ArrowRight">▶</button></div>
-  <div class="pedals"><button data-key="Space" class="hand">KÉZIFÉK</button><button data-key="ArrowDown" class="brake">FÉK</button><button data-key="ArrowUp" class="gas">GÁZ</button></div>
- </div>
+ <div class="stats"><div class="speed"><span id="speed">0</span><small> km/h</small></div><div class="damage">Arcade vezetés</div><div id="hint">Húzd a joystickot a kormányzáshoz és a pedálokhoz</div></div></div>
+ <div id="joystick" class="joystick right" aria-label="Virtuális analóg joystick"><div class="joy-ring"></div><div id="joyKnob" class="joy-knob"></div></div>
 </div>
-<div id="pausepanel" class="hidden"><div class="panel"><h1>Szünet</h1><p>Dunakeszi Drive · prototípus</p><button id="resume">Vissza a játékhoz</button><button id="reset">Újrakezdés</button><p class="tiny">A térképadatok OpenStreetMap-adatokból töltődnek le, majd helyben gyorsítótárazódnak.</p></div></div>
+<div id="pausepanel" class="hidden"><div class="panel"><h1>Szünet</h1><p>Dunakeszi Drive</p><p class="tiny">Joystick helye</p><div class="side-options"><button id="sideLeft">Bal oldal</button><button id="sideRight">Jobb oldal</button></div><button id="resume">Vissza a játékhoz</button><button id="reset">Újrakezdés</button><p class="tiny">A várostérkép OpenStreetMap-adatokból készül. Első indításkor internetkapcsolat szükséges.</p></div></div>
 <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script><script src="game.js"></script>
 </body></html>
